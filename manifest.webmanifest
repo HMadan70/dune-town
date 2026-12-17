@@ -1,0 +1,16 @@
+{
+  "name": "Dune Town",
+  "short_name": "Dune Town",
+  "description": "Turn a dead desert into a thriving city.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#17171f",
+  "theme_color": "#17171f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
